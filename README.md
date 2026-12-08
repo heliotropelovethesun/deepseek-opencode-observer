@@ -1,11 +1,10 @@
 <img width="274" height="352" alt="d-h" src="https://github.com/user-attachments/assets/e34faefa-0866-4a61-be0b-d9cf89e19093" />
 
 
-# deepseek-opencode-observer
-A read-only plugin for (DSH) that brings agent sessions into the DSH web UI: a sidebar tab with the session list and full transcripts, plus a model tool for the same data.
-If you run DSH and opencode side by side — DSH does the analysis, an opencode agent writes the
-long-form text — you currently switch between two windows. This plugin collapses that into one
-place, without ever writing to opencode.
+A DeepSeek Harness (DSH) plugin that brings opencode agent sessions into the DSH web UI. It has two modes:
+
+Read mode — the opencode_observer model tool and an Opencode tab with session lists and transcripts. Read mode is read-only.
+Write mode — the opencode_dispatch tool and a Send a task panel. This limited write mode starts an allow-listed agent task; it is the plugin's only state-changing capability.
 
 ## Features
 
