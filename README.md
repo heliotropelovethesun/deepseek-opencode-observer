@@ -1,6 +1,6 @@
 <img width="274" height="352" alt="d-h" src="https://github.com/user-attachments/assets/e34faefa-0866-4a61-be0b-d9cf89e19093" />
 
-
+UPDATE IN v1.1
 A DeepSeek Harness (DSH) plugin that brings opencode agent sessions into the DSH web UI. It has two modes:
 
 Read mode — the opencode_observer model tool and an Opencode tab with session lists and transcripts. Read mode is read-only.
