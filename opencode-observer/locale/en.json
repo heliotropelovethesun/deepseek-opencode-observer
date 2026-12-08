@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Opencode observer",
+    "description": "Read-only view of opencode agent sessions. The Opencode tab in the sidebar lists sessions (title, agent, model, status, cost, time) and shows the selected session's transcript with tool calls, token totals and auto-refresh (2 s while active, 10 s otherwise). The model tool opencode_observer returns the same as text. Data comes only from opencode-cli api GET to 127.0.0.1:28894; no prompts are sent and sessions are never changed.",
+    "detail": "docs/DETAIL.md"
+  }
+}

@@ -1,0 +1,4 @@
+- insert:
+    - id: opencode-observer
+      name: '@local/opencode-observer'
+      config: {}
