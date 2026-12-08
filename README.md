@@ -50,7 +50,7 @@ Failures — opencode not running, 404 for an unknown id — come back as plain 
                             opencode-cli.exe  api get /api/session…
                                             │
                                             ▼
-                            local opencode server  127.0.0.1:28894
+                            local opencode server  127.0.0.1:28894 (dynamic)
 ```
 
 Five design decisions worth knowing:
