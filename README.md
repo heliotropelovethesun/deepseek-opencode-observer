@@ -1,3 +1,6 @@
+<img width="274" height="352" alt="d-h" src="https://github.com/user-attachments/assets/e34faefa-0866-4a61-be0b-d9cf89e19093" />
+
+
 # deepseek-opencode-observer
 A read-only plugin for (DSH) that brings agent sessions into the DSH web UI: a sidebar tab with the session list and full transcripts, plus a model tool for the same data.
 If you run DSH and opencode side by side — DSH does the analysis, an opencode agent writes the
